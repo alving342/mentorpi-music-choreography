@@ -1,3 +1,14 @@
+build/
+install/
+log/
 
 __pycache__/
 *.pyc
+*.egg-info/
+
+*.mp3
+*.wav
+*.choreo.json
+
+.venv/
+.env
